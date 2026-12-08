@@ -1,0 +1,6 @@
+{
+  "headers": [
+    { "source": "/johon.txt", "headers": [ { "key": "x-kilo", "value": "johon" } ] },
+    { "source": "/", "headers": [ { "key": "x-kilo", "value": "johon" } ] }
+  ]
+}
